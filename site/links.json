@@ -19,7 +19,7 @@
     {
       "id": "forgejo",
       "label": "Forgejo",
-      "url": "https://git.cvsickle.com/cvsickle",
+      "url": "https://git.cvsickle.dev/cvsickle",
       "icon": "icons/forgejo.png",
       "color": "#fab387"
     },
